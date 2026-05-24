@@ -1,0 +1,6 @@
+python-telegram-bot
+reportlab
+Pillow
+arabic-reshaper
+python-bidi
+pypdf
